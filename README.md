@@ -74,13 +74,14 @@ This implementation addresses several security considerations that were present 
 
 ### 2. Sentinel Workspace Authentication
 - **Original**: Relied on shared keys for workspace authentication
-- **Improved**: Uses Azure AD authentication through Managed Identity
+- **Improved**: Uses Entra ID authentication through Managed Identity
 
 ### 3. Data Ingestion Method
 - **Original**: Used deprecated HTTP Data Collector API
 - **Improved**: Implements modern Log Ingestion API with Data Collection Rules (DCR)
-  - Better security through Azure AD authentication
-  - Enhanced monitoring capabilities
-  - Improved reliability
-  - Built-in schema validation
 
+## References:
+- [Cloudflare integration with Sentinel](https://developers.cloudflare.com/analytics/analytics-integrations/sentinel/)
+- [Data collector API deprecated](https://techcommunity.microsoft.com/blog/microsoftsentinelblog/transitioning-from-the-http-data-collector-api-to-the-log-ingestion-api%E2%80%A6what-doe/4403568)
+- [Advantages of the Log Ingestion API](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/custom-logs-migrate#advantages-of-the-log-ingestion-api)
+- 
