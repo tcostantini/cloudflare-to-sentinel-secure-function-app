@@ -84,4 +84,3 @@ This implementation addresses several security considerations that were present 
 - [Cloudflare integration with Sentinel](https://developers.cloudflare.com/analytics/analytics-integrations/sentinel/)
 - [Data collector API deprecated](https://techcommunity.microsoft.com/blog/microsoftsentinelblog/transitioning-from-the-http-data-collector-api-to-the-log-ingestion-api%E2%80%A6what-doe/4403568)
 - [Advantages of the Log Ingestion API](https://learn.microsoft.com/en-us/azure/azure-monitor/logs/custom-logs-migrate#advantages-of-the-log-ingestion-api)
-- 
